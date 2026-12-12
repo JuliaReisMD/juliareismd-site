@@ -147,10 +147,18 @@ section.wrap{padding-top:72px}
 .contact .btn-line:hover{background:#fff;color:var(--ink)}
 footer.wrap{padding-top:32px;padding-bottom:40px;font-size:14px;color:var(--muted)}
 
+.gallery{display:grid;grid-template-columns:1.333fr .75fr .75fr;gap:16px;margin-top:32px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.gallery img{width:100%;height:auto;display:block;border-radius:10px;background:var(--line)}
+.gallery figcaption{font-size:14px;line-height:1.5;color:var(--muted)}
+.gallery figcaption b{color:var(--ink);font-weight:600}
+
 @media (max-width:640px){
   .hero{gap:32px;padding-top:40px;padding-bottom:48px}
   .contact{padding:32px 24px}
   section.wrap{padding-top:56px}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery figure:first-child{grid-column:1 / -1}
 }
 @media print{
   .top nav,.actions,.contact .btn{display:none}
@@ -217,6 +225,24 @@ footer.wrap{padding-top:32px;padding-bottom:40px;font-size:14px;color:var(--mute
       </div>
     </div>
     <p class="note">Tools I use: Excel, Power BI, PowerPoint and Google Workspace.</p>
+  </section>
+
+  <section id="in-practice" class="wrap" aria-labelledby="practice-h">
+    <h2 id="practice-h">In practice</h2>
+    <div class="gallery">
+      <figure>
+        <img src="/assets/onco-in-rio-2025.jpg" width="960" height="720" alt="Speakers of the oncologic emergencies session on stage at the Onco in Rio 2025 congress" loading="lazy" decoding="async">
+        <figcaption><b>Onco in Rio 2025.</b> Speaker in the oncologic emergencies session at the 10th International Oncologia D'Or Congress.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/copem-2025.jpg" width="600" height="800" alt="Júlia Reis holding her COPEM 2025 congress badge" loading="lazy" decoding="async">
+        <figcaption><b>COPEM 2025, São Paulo.</b> Endocrinology congress.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/cbem-2024.jpg" width="600" height="800" alt="Júlia Reis at the CBEM 2024 congress sign in Recife" loading="lazy" decoding="async">
+        <figcaption><b>CBEM 2024, Recife.</b> Brazilian endocrinology and metabolism congress.</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section id="looking-for" class="wrap" aria-labelledby="looking-h">
